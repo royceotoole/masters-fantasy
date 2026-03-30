@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "env": {
+    "MASTERS_EVENT_ID": {
+      "description": "ESPN golf leaderboard event id (from leaderboard URL ?tournamentId=...)"
+    }
+  }
+}
